@@ -158,6 +158,7 @@ val revolverRollupPlugin = Project("sbt-revolver-rollup", file("rollup"))
     ),
     Seq(
       "org.scala-js" % "sbt-scalajs" % versions.scalaJs,
+      "org.scala-native" % "sbt-scala-native" % versions.scalaNative,
       "com.eed3si9n" % "sbt-buildinfo" % versions.sbtBuildInfo,
       "org.portable-scala" % "sbt-scalajs-crossproject" % versions.scalaJsCross,
       "com.github.sbt" % "sbt-native-packager" % versions.nativePackager

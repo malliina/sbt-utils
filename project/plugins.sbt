@@ -6,7 +6,7 @@ lazy val root = project
   .settings(
     libraryDependencies ++= Seq(
       "com.malliina" %% "primitives" % "6.17.0",
-      "commons-codec" % "commons-codec" % "1.22.1"
+      "commons-codec" % "commons-codec" % "1.23.0"
     ),
     Seq(
       "com.github.sbt" % "sbt-release" % "1.5.0",

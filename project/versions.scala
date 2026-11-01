@@ -1,7 +1,7 @@
 object versions:
   val circe = "0.14.17"
   val codeArtifact = "2.57.8"
-  val commonsCodec = "1.22.1"
+  val commonsCodec = "1.23.0"
   val fs2 = "3.14.0"
   val http4s = "0.23.38"
   val liveReload = "0.6.0"
@@ -20,4 +20,5 @@ object versions:
   val scalaFmt = "3.11.5"
   val scalaJs = "1.22.0"
   val scalaJsCross = "1.4.0"
+  val scalaNative = "0.5.12"
   val slf4j = "2.0.20"
