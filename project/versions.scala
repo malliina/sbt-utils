@@ -8,7 +8,7 @@ object versions:
   val logback = "1.6.5"
   val munit = "1.3.6"
   val munitCats = "1.0.7"
-  val nativePackager = "1.12.0"
+  val nativePackager = "1.13.0"
   val primitives = "6.17.0"
   val revolver = "0.11.2"
   val sbtBuildInfo = "0.13.2"
