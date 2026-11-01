@@ -4,7 +4,6 @@ import sbtrelease.ReleaseStateTransformations.*
 
 import scala.sys.process.Process
 
-// Uses Def.taskIf which is available only in 1.4.x
 ThisBuild / pluginCrossBuild / sbtVersion := "2.0.3"
 
 val tagReleaseProcess = settingKey[Seq[ReleaseStep]]("Tags and pushes a releasable version")
@@ -130,7 +129,7 @@ val liveReloadPlugin = Project("sbt-live-reload", file("live-reload"))
     } ++ Seq(
       "io.circe" %% "circe-generic" % versions.circe
     ),
-    addSbtPlugin("com.indoorvivants" % "sbt-revolver" % "0.11.2"),
+    addSbtPlugin("com.indoorvivants" % "sbt-revolver" % versions.revolver),
     addSbtPlugin("com.jamesward" % "sbt-reload" % versions.sbtReload)
   )
 
@@ -143,8 +142,8 @@ val netlify = project
       "co.fs2" %% "fs2-io" % versions.fs2,
       "com.malliina" %% "okclient-io" % versions.primitives,
       "commons-codec" % "commons-codec" % versions.commonsCodec,
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
-      "org.typelevel" %% "munit-cats-effect-3" % "1.0.7" % Test
+      "org.scalameta" %% "munit" % versions.munit % Test,
+      "org.typelevel" %% "munit-cats-effect-3" % versions.munitCats % Test
     )
   )
 

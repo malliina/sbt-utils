@@ -23,7 +23,7 @@ jobs:
           cache: sbt
       - uses: sbt/setup-sbt@v1
         with:
-          sbt-runner-version: 2.0.9
+          sbt-runner-version: 2.0.11
       - name: Run tests
         run: sbt "test;shutdown"
       - name: Run example-esbuild tests
