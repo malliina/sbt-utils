@@ -4,7 +4,7 @@ import sbt.Keys.*
 
 inThisBuild(
   Seq(
-    scalaVersion := "3.8.4",
+    scalaVersion := "3.9.0",
     organization := "com.malliina",
     version := "0.0.1"
   )

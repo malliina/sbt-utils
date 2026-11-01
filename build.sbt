@@ -13,7 +13,7 @@ inThisBuild(
   Seq(
     organization := "com.malliina",
     licenses += ("MIT", uri("https://opensource.org/licenses/MIT")),
-    scalaVersion := "3.8.4",
+    scalaVersion := "3.9.0",
     libraryDependencies ++= Seq(
       "org.scalameta" %% "munit" % versions.munit % Test
     )

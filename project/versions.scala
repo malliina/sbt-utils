@@ -16,7 +16,7 @@ object versions:
   val sbtRelease = "1.5.0"
   val sbtReload = "0.0.8"
   val sbtSonatype = "3.12.2"
-  val scala3 = "3.8.4"
+  val scala3 = "3.9.0"
   val scalaFmt = "3.11.5"
   val scalaJs = "1.22.0"
   val scalaJsCross = "1.4.0"
