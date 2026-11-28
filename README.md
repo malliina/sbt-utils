@@ -17,23 +17,23 @@ the POM XML, see *Usage*.
 
 To use sbt-revolver-rollup:
 
-    addSbtPlugin("com.malliina" % "sbt-revolver-rollup" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-revolver-rollup" % "2.0.12")
 
 To use sbt-bundler:
 
-    addSbtPlugin("com.malliina" % "sbt-bundler" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-bundler" % "2.0.12")
 
 To publish to Maven Central:
 
-    addSbtPlugin("com.malliina" % "sbt-utils-maven" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-utils-maven" % "2.0.12")
     
 The Node.js plugin:
 
-    addSbtPlugin("com.malliina" % "sbt-nodejs" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-nodejs" % "2.0.12")
 
 To use sbt-filetree:
 
-    addSbtPlugin("com.malliina" % "sbt-filetree" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-filetree" % "2.0.12")
 
 ## Usage
 
@@ -179,7 +179,7 @@ references the file will no longer compile.
 
 Add the following settings in `plugins.sbt`:
 
-    addSbtPlugin("com.malliina" % "sbt-filetree" % "2.0.11")
+    addSbtPlugin("com.malliina" % "sbt-filetree" % "2.0.12")
 
 Enable `FileTreePlugin` in your project:
 
