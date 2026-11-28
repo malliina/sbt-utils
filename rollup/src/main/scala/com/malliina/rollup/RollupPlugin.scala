@@ -5,7 +5,6 @@ import com.malliina.nodejs.NodeJsPlugin
 import com.malliina.rollup.CommonKeys.assetsPrefix
 import io.circe.parser.parse
 import io.circe.syntax.EncoderOps
-import org.apache.ivy.util.ChecksumHelper
 import org.scalajs.linker.interface.Report
 import org.scalajs.sbtplugin.ScalaJSPlugin.autoImport.*
 import org.scalajs.sbtplugin.{LinkerImpl, ScalaJSPlugin, Stage}
@@ -250,7 +249,7 @@ object RollupPlugin extends AutoPlugin:
   def process(commands: Seq[String], cwd: Path, log: Logger) =
     IO.runProcessSync(commands, cwd, log)
 
-  def computeChecksum(file: Path) = ChecksumHelper.computeAsString(file.toFile, sha1)
+  def computeChecksum(file: Path) = Hash.toHex(Hash(file.toFile))
 
   def makeRollupConfig(
     input: Path,

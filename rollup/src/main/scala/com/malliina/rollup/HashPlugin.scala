@@ -2,14 +2,13 @@ package com.malliina.rollup
 
 import com.malliina.build.FileIO
 import com.malliina.storage.{StorageLong, StorageSize}
-import org.apache.ivy.util.ChecksumHelper
 import sbt.*
 import sbt.Keys.{streams, target}
 
 import java.nio.file.{Files, Path}
 
 object HashPlugin extends AutoPlugin:
-  val algorithm = "md5"
+  val algorithm = "sha1"
 
   object autoImport:
     val hashIncludeExts = settingKey[Seq[String]]("Extensions to hash")
@@ -75,7 +74,7 @@ object HashPlugin extends AutoPlugin:
   )
 
   private def prepFile(file: Path, log: Logger) =
-    val checksum = ChecksumHelper.computeAsString(file.toFile, algorithm)
+    val checksum = Hash.toHex(Hash(file.toFile))
     val checksumFile = file.getParent.resolve(s"${file.getFileName}.$algorithm")
     if !Files.exists(checksumFile) then
       Files.writeString(checksumFile, checksum)

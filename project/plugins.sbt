@@ -5,13 +5,13 @@ lazy val root = project
   .dependsOn(commonRef)
   .settings(
     libraryDependencies ++= Seq(
-      "com.malliina" %% "primitives" % "6.17.0",
+      "com.malliina" %% "primitives" % "6.18.0",
       "commons-codec" % "commons-codec" % "1.23.0"
     ),
     Seq(
       "com.github.sbt" % "sbt-release" % "1.5.0",
-      "com.github.sbt" % "sbt-pgp" % "2.3.2",
-      "org.scalameta" % "sbt-mdoc" % "2.9.2",
-      "org.scalameta" % "sbt-scalafmt" % "2.6.1"
+      "com.github.sbt" % "sbt-pgp" % "2.4.0",
+      "org.scalameta" % "sbt-mdoc" % "2.10.0",
+      "org.scalameta" % "sbt-scalafmt" % "2.6.2"
     ) map addSbtPlugin
   )

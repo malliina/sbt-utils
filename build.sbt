@@ -4,7 +4,7 @@ import sbtrelease.ReleaseStateTransformations.*
 
 import scala.sys.process.Process
 
-ThisBuild / pluginCrossBuild / sbtVersion := "2.0.3"
+ThisBuild / pluginCrossBuild / sbtVersion := "2.1.0"
 
 val tagReleaseProcess = settingKey[Seq[ReleaseStep]]("Tags and pushes a releasable version")
 val updateDocs = taskKey[Unit]("Updates README.md")

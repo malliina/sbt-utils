@@ -3,7 +3,6 @@ package com.malliina.rollup
 import com.malliina.build.FileIO
 import com.malliina.nodejs.PathIO
 import com.malliina.rollup.CommonKeys.{assetsPrefix, assetsRoot, build}
-import org.apache.ivy.util.ChecksumHelper
 import org.scalajs.sbtplugin.ScalaJSPlugin.autoImport.{ModuleKind, fastLinkJS, fullLinkJS, scalaJSLinkerConfig, scalaJSLinkerOutputDirectory, scalaJSStage, scalaJSUseMainModuleInitializer}
 import org.scalajs.sbtplugin.{ScalaJSPlugin, Stage}
 import sbt.{Def, IO as _, *}
@@ -184,4 +183,5 @@ object EsbuildPlugin extends AutoPlugin:
   def process(commands: Seq[String], cwd: Path, log: Logger) =
     PathIO.runProcessSync(commands, cwd, log)
 
-  def computeChecksum(file: Path) = ChecksumHelper.computeAsString(file.toFile, sha1)
+  // SHA-1
+  def computeChecksum(file: Path): String = Hash.toHex(Hash(file.toFile))
